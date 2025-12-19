@@ -1,4 +1,4 @@
-hey! i'm kunal chattopadhyay, a high school developer 👋🏽
+hey! i'm `kunal chattopadhyay`, a high school developer 👋🏽
 
 since **2018**, i've been building projects and learning programming primarily through **hands-on, project-based work**. i enjoy combining different technologies to take ideas from concept to fully working applications.
 
