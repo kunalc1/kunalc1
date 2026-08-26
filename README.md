@@ -1,8 +1,8 @@
-hey! i'm `kunal chattopadhyay`, a high school developer 👋🏽
+hey! i'm `kunal chattopadhyay`, a developer/engineer at UIUC 👋🏽
 
 since **2018**, i've been building projects and learning programming primarily through **hands-on, project-based work**. i enjoy combining different technologies to take ideas from concept to fully working applications.
 
-right now, i'm exploring [svelte](https://svelte.dev/) to build faster, more interactive web experiences!
+right now, i'm exploring [KiCad](https://www.kicad.org/) to turn prototypes into polished PCB designs!
 
 **tech i've worked with:**  
 Python • NumPy • Pandas • Matplotlib  
